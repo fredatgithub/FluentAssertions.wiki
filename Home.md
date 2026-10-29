@@ -3,12 +3,19 @@ Welcome to the FluentAssertions wiki!
 Here are examples:
 
 `[Fact]
+
 public void Test_Is_prime_3()
+
 {
+
   const int source = 3;
+
   const bool expected = true;
+
   bool result = Helper.IsPrime(source);
+
   result.Should().Be(expected);
+
 }
 
 [Theory]
